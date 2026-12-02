@@ -48,11 +48,17 @@ The Java Quiz Application is a simple console-based quiz program developed using
 ```text
 Java_Quiz_Application/
 │
-├── QuizApplication.java
+├── docs/
+│   └── PROJECT_DOCUMENTATION.md
+│
+├── screenshots/
+│   └── Quiz_Output.png
+│
+├── src/
+│   └── QuizApplication.java
+│
 ├── README.md
-├── RUN.txt
-└── screenshots/
-    └── Quiz_Output.png
+└── sample-output.txt
 ```
 
 ## How to Compile and Run
