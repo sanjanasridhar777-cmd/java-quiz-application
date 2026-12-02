@@ -62,18 +62,18 @@ Java_Quiz_Application/
 ```
 
 ## How to Compile and Run
+## How to Compile and Run
 
 1. Install Java JDK.
 2. Open the project folder in VS Code.
 3. Open the terminal.
 4. Compile the program:
 
-   `javac QuizApplication.java`
+   `javac src/QuizApplication.java`
 
 5. Run the program:
 
-   `java QuizApplication`
-
+   `java -cp src QuizApplication`
 ## Sample Run
 
 ```text
