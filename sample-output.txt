@@ -1,0 +1,50 @@
+
+================================
+       JAVA QUIZ APPLICATION
+================================
+
+1. Which language is used for Android development?
+1. HTML
+2. Java
+3. CSS
+4. SQL
+Enter your answer: 2
+Correct answer!
+
+2. Which keyword is used to create a class?
+1. class
+2. create
+3. object
+4. define
+Enter your answer: 1
+Correct answer!
+
+3. Which method is the starting point of Java?
+1. start()
+2. run()
+3. main()
+4. execute()
+Enter your answer: 3
+Correct answer!
+
+4. Which symbol ends a Java statement?
+1. .
+2. ,
+3. :
+4. ;
+Enter your answer: 4
+Correct answer!
+
+5. Which data type stores whole numbers?
+1. int
+2. float
+3. char
+4. boolean
+Enter your answer: 1
+Correct answer!
+
+================================
+           QUIZ RESULT
+================================
+Your Score: 5 / 5
+Congratulations! You passed.
