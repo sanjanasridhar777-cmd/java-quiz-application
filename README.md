@@ -81,8 +81,13 @@ Congratulations! You passed.
 
 ## Output and Screenshots
 
-- **Output File:** `RUN.txt`
-- **Output Screenshot:** `screenshots/Quiz_Output.png`
+- **Output File:** [View Sample Output](sample-output.txt)
+
+- **Output Screenshot:** [View Quiz Output Screenshot](screenshots/Quiz_Output.png)
+
+### Screenshot Preview
+
+![Java Quiz Application Output](screenshots/Quiz_Output.png)
 
 ## Conclusion
 
